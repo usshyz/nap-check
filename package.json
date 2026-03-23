@@ -1,0 +1,17 @@
+{
+  "name": "nap-check",
+  "version": "1.0.0",
+  "description": "なっぷ(nap-camp.com)予約空き状況チェッカー",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:parse": "npx playwright test --grep parse",
+    "test:ui": "npx playwright test --grep ui",
+    "test:notify": "npx playwright test --grep notify",
+    "test:monitor": "npx playwright test --grep monitor"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}
